@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32421.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Egysegteszt_DavidSandor", "Egysegteszt_DavidSandor\Egysegteszt_DavidSandor.csproj", "{816DB895-C6DA-456E-B5EA-9AFBFD47CD99}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EgysegtesztTeszt_DavidSandor", "EgysegtesztTeszt_DavidSandor\EgysegtesztTeszt_DavidSandor.csproj", "{566D2B98-543E-46CB-BBF9-D1D0D50399AA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{816DB895-C6DA-456E-B5EA-9AFBFD47CD99}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{816DB895-C6DA-456E-B5EA-9AFBFD47CD99}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{816DB895-C6DA-456E-B5EA-9AFBFD47CD99}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{816DB895-C6DA-456E-B5EA-9AFBFD47CD99}.Release|Any CPU.Build.0 = Release|Any CPU
+		{566D2B98-543E-46CB-BBF9-D1D0D50399AA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{566D2B98-543E-46CB-BBF9-D1D0D50399AA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{566D2B98-543E-46CB-BBF9-D1D0D50399AA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{566D2B98-543E-46CB-BBF9-D1D0D50399AA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {7A68CFFB-369C-4152-839B-A924878B14DF}
+	EndGlobalSection
+EndGlobal
